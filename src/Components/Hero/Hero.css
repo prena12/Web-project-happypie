@@ -1,0 +1,156 @@
+/* Main Hero Container */
+.hero {
+    height: 100vh;
+    background: linear-gradient(180deg, #fde1ff, #e1ffea22 60%);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+/* Left Section */
+.hero-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    padding-left: 120px;
+    line-height: 1.2;
+}
+
+.hero-left h2 {
+    color: #090909;
+    font-size: 28px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.hero-left p {
+    color: #171717;
+    font-size: 64px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.hero-hand-icon {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.hero-hand-icon img {
+    width: 90px;
+}
+
+.hero-latest-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 20px;
+    border-radius: 50px;
+    margin-top: 30px;
+    background: #ff4141;
+    color: white;
+    font-size: 18px;
+    font-weight: 500; 
+    cursor: pointer;
+    transition: background 0.3s ease-in-out;
+}
+
+.hero-latest-btn:hover {
+    background: #e63b3b;
+}
+
+/* Right Section */
+.hero-right {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.hero-right img {
+    width: 100%;
+    height: auto;
+    max-width: 500px;
+    object-fit: cover;
+    border-radius: 15px; /* Optional for styling */
+}
+
+/* Media Queries */
+
+/* Medium Screens (Tablets 768px and below) */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .hero-left {
+        padding-left: 0;
+    }
+
+    .hero-left h2 {
+        font-size: 24px;
+    }
+
+    .hero-left p {
+        font-size: 48px;
+    }
+
+    .hero-hand-icon img {
+        width: 70px;
+    }
+
+    .hero-latest-btn {
+        width: 80%;
+        height: auto;
+        font-size: 16px;
+    }
+
+    .hero-right {
+        margin-top: 20px;
+        width: 100%;
+    }
+
+    .hero-right img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+/* Small Screens (Mobile Devices 480px and below) */
+@media (min-width: 480px) {
+    .hero {
+        padding: 15px;
+        position: relative;
+    }
+
+    .hero-left h2 {
+        font-size: 20px;
+    }
+
+    .hero-left p {
+        font-size: 36px;
+    }
+
+    .hero-hand-icon img {
+        width: 60px;
+        position: relative;
+    }
+
+    .hero-latest-btn {
+        font-size: 14px;
+        padding: 10px 15px;
+    }
+
+    .hero-right img {
+        max-width: 90%;
+        height: auto;
+    }
+}

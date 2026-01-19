@@ -1,0 +1,174 @@
+.navbar {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 16px;
+   box-shadow: 0 1px 3px -2px black;
+   position: relative;
+   background-color: white;
+   z-index: 1000;
+}
+
+.nav-logo {
+   display: flex;
+   align-items: center;
+   gap: 10px;
+}
+
+.nav-logo p {
+   color: #171717;
+   font-size: 28px;
+   font-weight: 600;
+}
+
+.nav-menu {
+   display: flex;
+   align-items: center;
+   gap: 30px;
+   list-style: none;
+   color: #626262;
+   font-size: 16px;
+   font-weight: 500;
+   transition: all 0.3s ease-in-out;
+}
+
+.nav-menu li {
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   gap: 3px;
+   cursor: pointer;
+}
+
+.nav-menu hr {
+   border: none;
+   width: 80%;
+   height: 3px;
+   border-radius: 10px;
+   background-color: black;
+}
+
+.nav-logo-cart {
+   display: flex;
+   align-items: center;
+   gap: 20px;
+}
+
+.nav-logo-cart button {
+   width: 120px;
+   height: 40px;
+   outline: none;
+   border: 1px solid black;
+   border-radius: 20px;
+   color: #515151;
+   font-size: 14px;
+   font-weight: 500;
+   background: white;
+   cursor: pointer;
+}
+
+.nav-logo-cart button:active {
+   background: ghostwhite;
+}
+
+.nav-cart-count {
+   width: 18px;
+   height: 18px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   margin-top: -30px;
+   margin-left: -40px;
+   border-radius: 50%;
+   font-size: 12px;
+   background: red;
+   color: white;
+}
+
+.hamburger {
+   display: none;
+   flex-direction: column;
+   gap: 5px;
+   cursor: pointer;
+}
+
+.hamburger div {
+   width: 25px;
+   height: 3px;
+   background-color: black;
+   transition: all 0.3s ease-in-out;
+}
+
+.nav-menu.show {
+   display: flex;
+   flex-direction: column;
+   position: absolute;
+   top: 60px;
+   left: 0;
+   width: 100%;
+   background-color: white;
+   padding: 20px;
+   gap: 10px;
+   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.nav-menu li {
+   align-items: flex-start;
+}
+
+/* Media Queries for Responsiveness */
+
+/* Tablet Screens */
+@media (max-width: 768px) {
+   .nav-menu {
+       display: none;
+   }
+
+   .hamburger {
+       display: flex;
+   }
+
+   .nav-logo-cart {
+       gap: 10px;
+   }
+
+   .nav-logo p {
+       font-size: 24px;
+   }
+
+   .nav-logo-cart button {
+       width: 100px;
+       height: 36px;
+       font-size: 12px;
+   }
+
+   .nav-cart-count {
+       margin-left: -30px;
+       margin-top: -25px;
+       width: 16px;
+       height: 16px;
+       font-size: 10px;
+   }
+}
+
+/* Mobile Screens */
+@media (max-width: 480px) {
+   .nav-logo p {
+       font-size: 20px;
+   }
+
+   .nav-logo-cart button {
+       width: 80px;
+       height: 30px;
+       font-size: 10px;
+   }
+
+   .nav-cart-count {
+       margin-left: -20px;
+       margin-top: -20px;
+       width: 14px;
+       height: 14px;
+       font-size: 8px;
+   }
+}

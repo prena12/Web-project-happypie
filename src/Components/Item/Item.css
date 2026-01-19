@@ -1,0 +1,85 @@
+.item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    padding: 10px;
+    box-sizing: border-box;
+    transition: transform 0.6s;
+    flex: 1;
+    min-width: 200px;
+    max-width: 300px;
+    margin: 10px;
+    border: 1px solid #eaeaea;
+    border-radius: 10px;
+    background-color: #fff;
+    transition: 0.3s;
+    text-align: center;
+    overflow: hidden;
+}
+
+.item p {
+    margin: 6px 0;
+    text-align: center;
+}
+
+.item-prices {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.item-prices-new {
+    color: #374151;
+    font-weight: bold;
+}
+
+.item-prices-old {
+    color: #8c8c88;
+    font-weight: 500;
+    text-decoration: line-through;
+}
+
+.item:hover {
+    transform: scale(1.05);
+}
+
+.item-image {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+/* Prevent Scroll Bar and Responsive Design */
+
+/* Flex container wrapper for items */
+.items-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* Media Queries */
+
+/* For medium screens (tablets, 768px and below) */
+@media (max-width: 768px) {
+    .item {
+        width: 100%;
+        padding: 15px;
+    }
+}
+
+/* For small screens (mobile devices, 480px and below) */
+@media (max-width: 480px) {
+    .item {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .item-prices {
+        gap: 10px;
+    }
+}
